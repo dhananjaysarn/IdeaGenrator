@@ -1,0 +1,133 @@
+:root {
+  --bg-primary: #050816;
+  --bg-secondary: #0b1120;
+
+  --purple: #7c3aed;
+  --violet: #9333ea;
+  --blue: #38bdf8;
+
+  --text: #f8fafc;
+  --muted: #94a3b8;
+}
+
+.galaxy-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(
+      white 1px,
+      transparent 1px
+    );
+
+  background-size:
+    100px 100px;
+
+  opacity: 0.25;
+
+  animation:
+    starMove 120s linear infinite;
+}
+
+.nebula-purple {
+  position: absolute;
+
+  width: 700px;
+  height: 700px;
+
+  top: -200px;
+  left: -100px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      124,
+      58,
+      237,
+      0.35
+    );
+
+  filter: blur(180px);
+}
+
+.nebula-blue {
+  position: absolute;
+
+  width: 600px;
+  height: 600px;
+
+  right: -100px;
+  bottom: -100px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(
+      56,
+      189,
+      248,
+      0.3
+    );
+
+  filter: blur(180px);
+}
+
+.glass-card {
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.05
+    );
+
+  backdrop-filter:
+    blur(15px);
+
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.1
+    );
+
+  border-radius: 24px;
+}
+
+.glow-text {
+  background:
+    linear-gradient(
+      90deg,
+      #38bdf8,
+      #7c3aed,
+      #a855f7
+    );
+
+  -webkit-background-clip:
+    text;
+
+  -webkit-text-fill-color:
+    transparent;
+}
+
+@keyframes starMove {
+  from {
+    transform:
+      translateY(0);
+  }
+
+  to {
+    transform:
+      translateY(-500px);
+  }
+}

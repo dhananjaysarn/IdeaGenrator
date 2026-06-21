@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "NovaHire",
+    "industry": "Technology",
+    "budget": "Low",
+    "experience": "Beginner",
+    "revenue": "Subscription",
+    "score": 89
+  },
+  {
+    "id": 2,
+    "name": "SkillBridge",
+    "industry": "Education",
+    "budget": "Medium",
+    "experience": "Intermediate",
+    "revenue": "Freemium",
+    "score": 92
+  },
+  {
+    "id": 3,
+    "name": "MediConnect",
+    "industry": "Healthcare",
+    "budget": "High",
+    "experience": "Advanced",
+    "revenue": "Commission",
+    "score": 94
+  },
+  {
+    "id": 4,
+    "name": "FinanceFlow",
+    "industry": "Finance",
+    "budget": "Medium",
+    "experience": "Intermediate",
+    "revenue": "Subscription",
+    "score": 88
+  },
+  {
+    "id": 5,
+    "name": "GameVerse",
+    "industry": "Gaming",
+    "budget": "High",
+    "experience": "Advanced",
+    "revenue": "Ads",
+    "score": 91
+  }
+]
